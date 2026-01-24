@@ -1,4 +1,4 @@
-package com.example.quivio.ui.theme
+package com.example.quivio.core.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
